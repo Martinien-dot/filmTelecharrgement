@@ -1,0 +1,27 @@
+backend_spring_moviesUploader/uploads/
+
+# Dependencies
+node_modules/
+frontend_react_moviesUploader/node_modules/
+
+# Production builds
+dist/
+build/
+frontend_react_moviesUploader/dist/
+
+# Environment variables
+.env
+.env.local
+
+# Logs
+*.log
+npm-debug.log*
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+EOF
